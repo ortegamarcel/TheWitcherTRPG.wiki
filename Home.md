@@ -1,4 +1,4 @@
-First of all, I want to thank @AnthonyMonette for his awesome implementation of TheWitcherTRPG Foundry system, on which this project (fork) is based on. Also, I will create pull requests for all features and bugfixes I'll add here.
+First of all, I want to thank [AnthonyMonette](https://github.com/AnthonyMonette) for his awesome implementation of [TheWitcherTRPG Foundry system](https://github.com/AnthonyMonette/TheWitcherTRPG), on which this project (fork) is based on. Also, I will create pull requests for all features and bugfixes I'll add here.
 
 But, if you want those bugfixes and features asap and don't want to wait until they are reviewed and merged in the original system, you can install this "Development Version". But be aware, that there still might be some bugs, specially in some of the new features.
 
