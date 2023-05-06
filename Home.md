@@ -18,8 +18,8 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 ## Features Overview
 | Feature | Linked Issue | Status |
 |:--------|:-------------|-------:|
-| Improved Inventory | - | Develop |
-| Zoomable Images | - | Develop |
+| [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | Develop |
+| [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | Develop |
 
 ## Bugfixes Overview
 | Bug | Linked Issue | Status |
