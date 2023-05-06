@@ -10,6 +10,13 @@ Here is an installation guide on how to use this "development" version of The Wi
 
 **All your old world should still work, but they will use the new develop version now.** To go back to the original version you can always delete the folder from systems and put back the old one (if you used step 1.2) or reinstall it via the Foundry Setup. You might loose some settings you have changed if you reinstall it.
 
+# Install TheWitcherTRPG-Develop as own system
+
+1. On Foundry VTT's Configuration and Setup screen, go to Game Systems
+2. Click Install System
+3. In the Manifest URL field, paste: https://github.com/ortegamarcel/TheWitcherTRPG/releases/latest/download/system.json
+4. Click Install next to the pasted Manifest URL
+
 ------------------------------------------------------------------------------------------------------------------------
 
 *The location of all your foundry files and data. Here you should have at least a `modules`, `systems` and `worlds` folder.
