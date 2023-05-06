@@ -28,3 +28,23 @@
 * fixed critical issue where some character sheets would not open
 
 It comes with english and german translation.
+
+-------------------------------------------------------------------------------
+
+# Zoomable Images
+![settings](https://user-images.githubusercontent.com/9929801/235980327-d3b409d7-22be-4613-9235-15da6a7dfab8.png)
+![checkbox](https://user-images.githubusercontent.com/9929801/235980345-a876deea-5c6a-4085-9bc8-a4e6a0ba65f8.png)
+![mouse-hover](https://user-images.githubusercontent.com/9929801/235980348-654d1c0a-080c-462e-b613-67a0d2afbfd7.png)
+![zoom-in](https://user-images.githubusercontent.com/9929801/235980338-1b5e1e73-dd63-46a2-952e-40ac961f2457.png)
+
+## Problem
+Some of my players have quest items in their inventory with an relevant image. Unfortunately, there is no option for them to make it bigger.
+
+## Changes
+* On some item sheets there is a new "Zoomable"-checkbox. If checked, the players can click on the item image in their inventory to open it in a larger dialog.
+* The dialog is resizeable and the image scales with the dialog width.
+* On which item sheets the checkbox appears can be configured in the game settings. There is also the option, that only the GM can see it. (Players can still "zoom in".)
+* You can also completely disable this by leaving the settings value empty
+* By default it applies to "Valuable"-items and only the GM can decide, if an image is zoomable or not.
+* Showing a visual indication that an item image is clickable/zoomable.
+* Supports english and german
