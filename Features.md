@@ -50,3 +50,8 @@ Some of my players have quest items in their inventory with an relevant image. U
 * By default it applies to "Valuable"-items and only the GM can decide, if an image is zoomable or not.
 * Showing a visual indication that an item image is clickable/zoomable.
 * Supports english and german
+
+--------------------------------------------------------------------------------
+
+# Compatibility with Token Action HUD TheWitcherTRPG
+[Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/fvtt-token-action-hud-TheWitcherTRPG) is the implementation of [Token Action HUD Core](https://foundryvtt.com/packages/token-action-hud-core) module for TheWitcherTRPG system. Unfortunately, it is not fully compatible with the [original version](https://github.com/AnthonyMonette/TheWitcherTRPG) of the system. So this feature here is a compatibility patch, if you want to use the Token Action HUD module.
