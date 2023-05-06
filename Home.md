@@ -20,6 +20,7 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 |:--------|:-------------|-------:|
 | [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | Develop |
 | [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | Develop |
+| [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue]() | Develop |
 
 ## Bugfixes Overview
 | Bug | Linked Issue | Status |
