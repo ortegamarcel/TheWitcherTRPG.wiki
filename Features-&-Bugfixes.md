@@ -5,13 +5,13 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 * "Develop" means, that it is available in this development stage, but not in the original version of @AnthonyMonette.
 * "Released" means, that is is available here and in the original version.
 
-# Features
+# Features Overview
 | Feature | Linked Issue | Status |
 |:--------|:-------------|-------:|
 | Improved Inventory | - | Develop |
 | Zoomable Images | - | Develop |
 
-# Bugfixes
+# Bugfixes Overview
 | Bug | Linked Issue | Status |
 |:----|:-------------|-------:|
 | Show and apply Armor when applying damage | - | Develop |
