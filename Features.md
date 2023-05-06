@@ -3,7 +3,6 @@
 ![improved-inventory-v2](https://user-images.githubusercontent.com/9929801/235195962-3e905e60-a842-4fcb-8656-59bbb2656159.png)
 ![improved-inventory-diagrams-and-formulae](https://user-images.githubusercontent.com/9929801/235448816-b73b1e51-7eac-4727-9f06-79a7cae36ba6.png)
 
-# Improved Inventory
 * fixed columns of Valuables in inventory (no longer misaligned)  (see screenshot)
 * reorganized inventory  (see screenshot)
     - introduced new sub types for valuables: quest-item and alchemical-item
