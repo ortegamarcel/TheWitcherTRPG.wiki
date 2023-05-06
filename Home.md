@@ -16,13 +16,13 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 * "Released" means, that is is available here and in the original version.
 
 ## Features Overview
-| Feature | Linked Issue | Status |
-|:--------|:-------------|-------:|
-| [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | Develop |
-| [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | Develop |
-| [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue]() | Develop |
+| Feature | Linked Issue | PR | Status |
+|:--------|:-------------|:---|-------:|
+| [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/297) | Develop |
+| [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/299) | Develop |
+| [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/106) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/300) | Develop |
 
 ## Bugfixes Overview
-| Bug | Linked Issue | Status |
-|:----|:-------------|-------:|
-| Show and apply Armor when applying damage | - | Develop |
+| Bug | Linked Issue | PR | Status |
+|:----|:-------------|:---|-------:|
+| Show and apply Armor when applying damage | [Part of Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/282) | Part of the feature PRs | Develop |
