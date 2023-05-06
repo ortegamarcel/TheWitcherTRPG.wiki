@@ -25,4 +25,4 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 ## Bugfixes Overview
 | Bug | Linked Issue | PR | Status |
 |:----|:-------------|:---|-------:|
-| Show and apply Armor when applying damage | [Part of Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/282) | [PR by @Galonas](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/288) | Develop |
+| Show and apply Armor when applying damage | [Part of Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/282) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/288) by [Galonas](https://github.com/Galonas) | Develop |
