@@ -2,7 +2,7 @@
 
 1. On Foundry VTT's Configuration and Setup screen, go to Game Systems
 2. Click Install System
-3. In the Manifest URL field, paste: https://github.com/ortegamarcel/TheWitcherTRPG/releases/latest/download/system.json
+3. In the Manifest URL field, paste: `https://github.com/ortegamarcel/TheWitcherTRPG/releases/latest/download/system.json`
 4. Click Install next to the pasted Manifest URL
 
 You will notice, that the version of the system changed to something like `v0.97-alpha.3` and the url to `https://github.com/ortegamarcel/TheWitcherTRPG`. **The update button will now only check for new versions in this repostitory/url and not in the original one.** 
