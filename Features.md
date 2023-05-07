@@ -57,5 +57,6 @@ Some of my players have quest items in their inventory with an relevant image. U
 [Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/fvtt-token-action-hud-TheWitcherTRPG) is the implementation of [Token Action HUD Core](https://foundryvtt.com/packages/token-action-hud-core) module for TheWitcherTRPG system. Unfortunately, it is not fully compatible with the [original version](https://github.com/AnthonyMonette/TheWitcherTRPG) of the system. So this feature here is a compatibility patch, if you want to use the Token Action HUD module.
 
 ---------------------------------------------------------------------------------
+
 # Mounts do not contribute to the carried weight
 ![carried-weight](https://user-images.githubusercontent.com/9929801/235451350-74bc1631-8880-4b1f-9da8-114ec6b7fc01.png)
