@@ -17,11 +17,12 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 * "Released" means, that is is available here and in the original version.
 
 ## Features Overview
-| Feature | Linked Issue | PR | Status |
-|:--------|:-------------|:---|-------:|
-| [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/297) | Develop |
-| [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/299) | Develop |
-| [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/106) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/300) | Develop |
+| Feature | Linked Issue | PR | Status | Version |
+|:--------|:-------------|:---|-------:|:--------|
+| [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/297) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
+| [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/299) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
+| [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/106) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/300) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
+| Mounts do not contribute to the carried weight | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/298) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
 
 ## Bugfixes Overview
 | Bug | Linked Issue | PR | Status |
