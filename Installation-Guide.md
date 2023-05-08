@@ -11,8 +11,8 @@ You will notice, that the version of the system changed to something like `v0.97
 Here is an installation guide on how to use this "development" version of The Witcher TRPG system by replacing the original version.
 
 1. If you have the original version installed, you need to delete it. `<root*>/systems/TheWitcherTRPG`. Otherwise you can skip this step.
-    1.1 Alternatively, you can also rename it (that will show an error when you start foundry), which means this version won't work anymore or
-    1.2 `Ctrl-x` + `Ctrl-v` to move it to a different location outside your foundry-folder*, so you have a backup if something goes wrong.
+    - Alternatively, you can also rename it (that will show an error when you start foundry), which means this version won't work anymore or
+    - `Ctrl-x` + `Ctrl-v` to move it to a different location outside your foundry-folder*, so you have a backup if something goes wrong.
 2. [Download the ZIP-file](https://github.com/ortegamarcel/TheWitcherTRPG/releases/latest/download/system.zip) of the development version
 3. Unpack it into `<foundry-folder*>/systems`.
 
