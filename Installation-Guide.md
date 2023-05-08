@@ -21,6 +21,7 @@ To roll back to the original version you need to uninstall this and re-install t
 
 > Don't worry, it shouldn't have any effects on your worlds, since they are technically linked by a "system-ID", and both, this and the original version, have the same ID "TheWitcherTRPG". But if you want, you can move the `systems/TheWitcherTRPG` folder to another location before following the steps on top. So that you have a backup copy of the original system.
 
+# Support
 If you have questions you can contact me via (Foundry VTT) Discord Server, `einToastbrot#1918`, or create an issue [here](https://github.com/AnthonyMonette/TheWitcherTRPG/issues).
 
 ------------------------------------------------------------------------------------------------------------------------
