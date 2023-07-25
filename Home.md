@@ -23,6 +23,7 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 | [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/299) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
 | [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/106) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/300) | Develop | [v0.97-alpha.4](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.4) |
 | [Mounts do not contribute to the carried weight](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#mounts-do-not-contribute-to-the-carried-weight) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/298) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
+| Foundry V11 Support | - | - | Develop | [v0.97-alpha.5](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.5) |
 
 ## Bugfixes Overview
 | Bug | Linked Issue | PR | Status |
