@@ -19,13 +19,13 @@ I will mark all features and bugfixes with a status, so you know where it is ava
 ## Features Overview
 | Feature | Linked Issue | PR | Status | Version |
 |:--------|:-------------|:---|:-------|:--------|
-| [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/297) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
-| [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/299) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
-| [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/106) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/300) | Develop | [v0.97-alpha.4](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.4) |
-| [Mounts do not contribute to the carried weight](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#mounts-do-not-contribute-to-the-carried-weight) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/298) | Develop | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) |
-| Foundry V11 Support | - | - | Develop | [v0.97-alpha.5](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.5) |
+| [Improved Inventory](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#improved-inventory) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/297) | Released | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) and v0.97 |
+| [Zoomable Images](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#zoomable-images) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/299) | Released | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) and v0.97 |
+| [Compatibility with Token Action HUD TheWitcherTRPG](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#compatibility-with-token-action-hud-thewitchertrpg) | [Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/106) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/300) | Released | [v0.97-alpha.4](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.4) and v0.97 |
+| [Mounts do not contribute to the carried weight](https://github.com/ortegamarcel/TheWitcherTRPG/wiki/Features#mounts-do-not-contribute-to-the-carried-weight) | - | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/298) | Released | [v0.97-alpha.3](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.3) and v0.97 |
+| Foundry V11 Support | - | - | Released | [v0.97-alpha.5](https://github.com/ortegamarcel/TheWitcherTRPG/releases/tag/v0.97-alpha.5) and v0.97 |
 
 ## Bugfixes Overview
 | Bug | Linked Issue | PR | Status |
 |:----|:-------------|:---|-------:|
-| Show and apply Armor when applying damage | [Part of Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/282) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/288) by [Galonas](https://github.com/Galonas) | Develop |
+| Show and apply Armor when applying damage | [Part of Issue](https://github.com/AnthonyMonette/TheWitcherTRPG/issues/282) | [PR](https://github.com/AnthonyMonette/TheWitcherTRPG/pull/288) by [Galonas](https://github.com/Galonas) | Released |
